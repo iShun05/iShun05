@@ -103,7 +103,7 @@ Descarga directa, sin conocimientos técnicos: cada uno incluye instalador y gu�
 | **iHomworks** | Windows · Linux · macOS | Aprende y practica PHP en español con un editor tipo VS Code |
 | **iAstralLog** | Web | Guía no oficial en español de Honkai: Star Rail, sin rastreo |
 | **iCanal** | macOS | Estudio de vídeo para un canal de tecnología: guion, voz y animaciones en horizontal y vertical (Remotion) |
-| **iOllamaPanel** | VS Code (macOS) | Chat con modelos locales de Ollama en el panel lateral, con búsqueda y lectura de páginas web |
+| **iOllamaPanel** | VS Code (macOS) | Chat con modelos locales de Ollama en el panel lateral: búsqueda web, tiempo actual y creación de páginas y documentos |
 
 ---
 
