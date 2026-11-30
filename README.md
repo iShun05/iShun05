@@ -9,7 +9,7 @@
 <img src="assets/iNexo.svg" width="410" alt="iNexo · macOS · Espacio de trabajo para proyectos, agentes y terminal.">
 <img src="assets/iNexoTTY.svg" width="410" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y dibujo por GPU.">
 <img src="assets/iSecurityKey.svg" width="410" alt="iSecurityKey · macOS · iOS · Windows · Linux · Android · Contraseñas, llaves de acceso y marcadores cifrados, con biometría.">
-<img src="assets/iWorkingHours.svg" width="410" alt="iWorkingHours · iOS · macOS · Web · Registro de horas con cuartos de hora y horas nocturnas.">
+<img src="assets/iWorkingHours.svg" width="410" alt="iWorkingHours · iOS · macOS · Registro de horas con cuartos de hora y horas nocturnas.">
 </p>
 
 ## Extensiones
