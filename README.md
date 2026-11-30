@@ -8,6 +8,7 @@
 <a href="https://github.com/iShun05/Nexo"><img src="assets/iNexo.svg" width="270" alt="iNexo · macOS · Proyectos, agentes de IA y terminal en una sola app. MIT."></a>
 <a href="https://github.com/iShun05/iNexoTTY"><img src="assets/iNexoTTY.svg" width="270" alt="iNexoTTY · macOS · Rust · Terminal nativa con libghostty-vt y dibujo por GPU. MIT."></a>
 <a href="https://github.com/iShun05/iRelevo"><img src="assets/iRelevo.svg" width="270" alt="iRelevo · Claude Desktop · macOS · Reparte una tarea entre varias IA y arranca cuando la apruebas. MIT."></a>
+<img src="assets/iNexoKey.svg" width="270" alt="iNexoKey · macOS · iOS · Contraseñas, llaves de acceso y marcadores cifrados. Repositorio privado.">
 </p>
 
 <p align="center"><a href="https://github.com/iShun05/Nexo"><img src="https://raw.githubusercontent.com/iShun05/Nexo/main/docs/captura.png" width="840" alt="iNexo con datos de ejemplo"></a></p>
@@ -16,7 +17,6 @@
 
 <p align="center">
 <a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/iWinInstaller.svg" width="410" alt="iWinInstaller · Windows 10 y 11 · Instala y actualiza aplicaciones, revisa el equipo y reúne mantenimiento. MIT."></a>
-<img src="assets/iSecurityKey.svg" width="410" alt="iSecurityKey · macOS · iOS · Windows · Linux · Android · Contraseñas, llaves de acceso y marcadores cifrados, con biometría.">
 <img src="assets/iWorkingHours.svg" width="410" alt="iWorkingHours · iOS · macOS · Registro de horas con cuartos de hora y horas nocturnas.">
 </p>
 
