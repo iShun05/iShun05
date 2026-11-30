@@ -104,6 +104,7 @@ Descarga directa, sin conocimientos técnicos: cada uno incluye instalador y gu�
 | **iAstralLog** | Web | Guía no oficial en español de Honkai: Star Rail, sin rastreo |
 | **iCanal** | macOS | Estudio de vídeo para un canal de tecnología: guion, voz y animaciones en horizontal y vertical (Remotion) |
 | **iOllamaPanel** | VS Code (macOS) | Chat con modelos locales de Ollama en el panel lateral: búsqueda web, tiempo actual y creación de páginas y documentos |
+| **iNexoTTY** | macOS | Terminal nativa en Rust con motor libghostty-vt y dibujo por GPU |
 
 ---
 
