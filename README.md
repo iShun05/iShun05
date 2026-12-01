@@ -18,7 +18,7 @@
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
 </p>
 
-### Otras aplicaciones
+### Otras aplicaciones fuera del ecosistema iNexo
 
 <p align="center">
 <a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/perfil-iwininstaller.svg" width="338" alt="iWinInstaller · Windows 10 y 11 · Instalación de programas, diagnóstico y mantenimiento del PC. · Descargar v5.9"></a>
