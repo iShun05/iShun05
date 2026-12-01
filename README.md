@@ -1,58 +1,53 @@
-<p align="center"><img src="assets/cabecera.svg" width="840" alt="iShun05 · Desarrollador en Valencia"></p>
+<p align="center"><img src="assets/portada-perfil.svg" width="760" alt="iShun05 · Desarrollo independiente en Valencia · Apps, extensiones, web y mods"></p>
 
-<p align="center">Desarrollo aplicaciones para Mac, iPhone y Windows, extensiones de navegador y mods en español.</p>
-
-<p align="center">
-<a href="#aplicaciones">Aplicaciones</a> ·
-<a href="#extensiones">Extensiones</a> ·
-<a href="#páginas-web">Páginas web</a> ·
-<a href="#mods-y-juegos">Mods y juegos</a> ·
-<a href="https://www.instagram.com/_shun._05/">Instagram</a>
-</p>
+<p align="center"><a href="#aplicaciones"><strong>Apps</strong></a> · <a href="#extensiones"><strong>Extensiones</strong></a> · <a href="#páginas-web"><strong>Web</strong></a> · <a href="#mods-y-juegos"><strong>Mods y juegos</strong></a> · <a href="https://www.instagram.com/_shun._05/">Instagram</a></p>
 
 ## Aplicaciones
 
-### Ecosistema iNexo
+### iNexo para macOS
 
-<p align="center"><a href="https://github.com/iShun05/Nexo"><img src="https://raw.githubusercontent.com/iShun05/Nexo/main/docs/captura.png" width="840" alt="iNexo en macOS, con un proyecto de ejemplo y la terminal integrada"></a></p>
+<p align="center"><a href="https://github.com/iShun05/Nexo/releases/latest"><img src="https://raw.githubusercontent.com/iShun05/Nexo/main/docs/captura.png" width="760" alt="Captura de iNexo con un proyecto de ejemplo y la terminal integrada"></a></p>
 
-- **iNexo** · **macOS**. Organiza proyectos, agentes de IA y terminales en un mismo espacio. [Código](https://github.com/iShun05/Nexo) · [Descargar v0.7.21](https://github.com/iShun05/Nexo/releases/latest)
-- **iNexoTTY** · **macOS**. Terminal nativa en Rust con libghostty-vt y renderizado por GPU. [Código](https://github.com/iShun05/iNexoTTY) · [Descargar v0.17](https://github.com/iShun05/iNexoTTY/releases/latest)
-- **iRelevo** · **Claude Desktop en macOS**. Reparte tareas entre asistentes de IA y arranca el trabajo tras aprobar el plan. [Código](https://github.com/iShun05/iRelevo) · [Descargar v0.4.0](https://github.com/iShun05/iRelevo/releases/latest)
-- **iNexoKey** · **macOS e iPhone**. Gestor de contraseñas, llaves de acceso y marcadores cifrados. Proyecto privado.
+<p align="center">Proyectos, agentes de IA y terminal en un mismo espacio.<br><a href="https://github.com/iShun05/Nexo/releases/latest"><strong>Descargar iNexo v0.7.21</strong></a> · <a href="https://github.com/iShun05/Nexo">Ver código</a></p>
 
-### Más aplicaciones
-
-- **iWinInstaller** · **Windows 10 y 11**. Instala y actualiza aplicaciones y reúne herramientas de diagnóstico y mantenimiento del PC. [Código](https://github.com/iShun05/iWinInstaller) · [Descargar v5.9](https://github.com/iShun05/iWinInstaller/releases/latest)
-- **iWorkingHours** · **iPhone y macOS**. Registra jornadas, cuartos de hora y horas nocturnas. Proyecto privado.
+<p align="center">
+<a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y renderizado por GPU. · Descargar v0.17"></a>
+<a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-irelevo.svg" width="338" alt="iRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
+<a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/perfil-iwininstaller.svg" width="338" alt="iWinInstaller · Windows 10 y 11 · Instalación de programas, diagnóstico y mantenimiento del PC. · Descargar v5.9"></a>
+<img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
+<img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
+</p>
 
 ## Extensiones
 
-- **iInstagramView** · **Safari en iPhone, iPad y Mac · Chrome/Chromium**. Consulta quién te sigue y quién no te sigue de vuelta.
-- **iMangaTranslate** · **Safari en iPhone, iPad y Mac**. Lee y traduce manga con el reconocimiento de texto de Apple Vision.
-- **iPlayVideo** · **Safari en iPhone, iPad y Mac · Chrome/Chromium**. Controla la velocidad, el volumen y los saltos del vídeo web desde un panel flotante.
+<p align="center">
+<img src="assets/perfil-iinstagramview.svg" width="338" alt="iInstagramView · Safari · Chrome / Chromium · Consulta quién te sigue y quién no te sigue de vuelta. · Safari en iPhone, iPad y Mac">
+<img src="assets/perfil-imangatranslate.svg" width="338" alt="iMangaTranslate · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
+<img src="assets/perfil-iplayvideo.svg" width="338" alt="iPlayVideo · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
+</p>
 
 ## Páginas web
 
-Los enlaces de esta sección se añaden cuando hay un sitio accesible públicamente. Actualmente no hay una web pública confirmada.
+<p align="center">
+<a href="https://iblogshun.staffdavidms2005.workers.dev/"><img src="assets/perfil-iblogshun.svg" width="338" alt="iBlogShun · Web · Escritorio y móvil · Portal académico de ASIR con horarios interactivos y herramientas de estudio. · Abrir sitio web"></a>
+</p>
 
 ## Mods y juegos
 
-### Balatro
+<p align="center">
+<a href="https://github.com/iShun05/Balatro-Modpack-ES/releases/latest"><img src="assets/perfil-balatro.svg" width="338" alt="Balatro Modpack ES · Balatro · Pack de mods en español con instaladores y guía. · Descargar v0.5 · Windows y macOS"></a>
+<a href="https://github.com/iShun05/GuiaTraduccionES-Balatro/releases/latest"><img src="assets/perfil-guiabalatro.svg" width="338" alt="Guía y Traducción ES · Balatro · Traducciones y guía de mods para Steamodded y Lovely. · Descargar v0.6 · Windows y macOS"></a>
+<a href="https://github.com/iShun05/Isaac-Modpack-ES/releases/latest"><img src="assets/perfil-isaac.svg" width="338" alt="Isaac Modpack ES · The Binding of Isaac: Repentance+ · Pack en español con REPENTOGON. Windows 10/11 · Mac con Sikarugir. · Descargar v2.3"></a>
+<a href="https://github.com/iShun05/PvZ-Fusion-ES/releases/latest"><img src="assets/perfil-pvz.svg" width="338" alt="PvZ Fusion ES · Plants vs. Zombies Fusion · Parche de traducción al español. Windows · Mac con Sikarugir. · Descargar v0.1"></a>
+</p>
 
-- **Balatro Modpack ES** · **Windows y macOS**. Pack de mods en español con instaladores y guía. [Código](https://github.com/iShun05/Balatro-Modpack-ES) · [Descargar v0.5](https://github.com/iShun05/Balatro-Modpack-ES/releases/latest)
-- **Guía y Traducción ES** · **Windows y macOS con Steamodded y Lovely**. Traduce textos de otros mods y explica qué hace cada uno. [Código](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Descargar v0.6](https://github.com/iShun05/GuiaTraduccionES-Balatro/releases/latest)
+<details>
+<summary>Código fuente y tecnologías</summary>
 
-### The Binding of Isaac: Repentance+
-
-- **Isaac Modpack ES** · **Windows 10/11 y macOS con Sikarugir**. Pack en español con selector de mods y guía de REPENTOGON. [Código](https://github.com/iShun05/Isaac-Modpack-ES) · [Descargar v2.3](https://github.com/iShun05/Isaac-Modpack-ES/releases/latest)
-
-### Plants vs. Zombies Fusion
-
-- **PvZ Fusion ES** · **Windows y macOS con Sikarugir**. Traducción comunitaria al español, con catálogo ampliado e instaladores para PvZ Fusion. [Código](https://github.com/iShun05/PvZ-Fusion-ES) · [Descargar v0.1](https://github.com/iShun05/PvZ-Fusion-ES/releases/latest)
-
-## Tecnologías
+[Nexo](https://github.com/iShun05/Nexo) · [iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iRelevo](https://github.com/iShun05/iRelevo) · [iWinInstaller](https://github.com/iShun05/iWinInstaller) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
 
 - **Aplicaciones** · Swift, SwiftUI, Xcode, Rust, Tauri, Electron, C#, .NET Framework y PowerShell.
 - **Web y extensiones** · HTML, CSS, JavaScript, TypeScript, React y Bootstrap.
 - **Mods y herramientas** · Lua, Steamodded, Lovely, Talisman, Python, Java, FFmpeg y Git.
+
+</details>
