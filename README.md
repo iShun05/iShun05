@@ -4,7 +4,9 @@
 
 ## Aplicaciones
 
-### iNexo para macOS
+### Ecosistema iNexo
+
+#### iNexo para macOS
 
 <p align="center"><a href="https://github.com/iShun05/Nexo/releases/latest"><img src="https://raw.githubusercontent.com/iShun05/Nexo/main/docs/captura.png" width="760" alt="Captura de iNexo con un proyecto de ejemplo y la terminal integrada"></a></p>
 
@@ -12,10 +14,15 @@
 
 <p align="center">
 <a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y renderizado por GPU. · Descargar v0.17"></a>
-<a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-irelevo.svg" width="338" alt="iRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
+<a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-inexorelevo.svg" width="338" alt="iNexoRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
+<img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
+</p>
+
+### Otras aplicaciones
+
+<p align="center">
 <a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/perfil-iwininstaller.svg" width="338" alt="iWinInstaller · Windows 10 y 11 · Instalación de programas, diagnóstico y mantenimiento del PC. · Descargar v5.9"></a>
 <img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
-<img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
 </p>
 
 ## Extensiones
@@ -44,7 +51,7 @@
 <details>
 <summary>Código fuente y tecnologías</summary>
 
-[Nexo](https://github.com/iShun05/Nexo) · [iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iRelevo](https://github.com/iShun05/iRelevo) · [iWinInstaller](https://github.com/iShun05/iWinInstaller) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
+[Nexo](https://github.com/iShun05/Nexo) · [iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iNexoRelevo](https://github.com/iShun05/iRelevo) · [iWinInstaller](https://github.com/iShun05/iWinInstaller) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
 
 - **Aplicaciones** · Swift, SwiftUI, Xcode, Rust, Tauri, Electron, C#, .NET Framework y PowerShell.
 - **Web y extensiones** · HTML, CSS, JavaScript, TypeScript, React y Bootstrap.
