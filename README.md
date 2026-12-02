@@ -23,6 +23,7 @@
 <p align="center">
 <a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/perfil-iwininstaller.svg" width="338" alt="iWinInstaller · Windows 10 y 11 · Instalación de programas, diagnóstico y mantenimiento del PC. · Descargar v5.9"></a>
 <img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
+<img src="assets/perfil-iaudiostickerbot.svg" width="338" alt="iAudioStickerBot · macOS y Windows · Bot privado de WhatsApp para crear stickers con audio desde vídeos. · Aplicación privada">
 </p>
 
 ## Extensiones
@@ -54,7 +55,7 @@
 [Nexo](https://github.com/iShun05/Nexo) · [iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iNexoRelevo](https://github.com/iShun05/iRelevo) · [iWinInstaller](https://github.com/iShun05/iWinInstaller) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
 
 - **Aplicaciones** · Swift, SwiftUI, Xcode, Rust, Tauri, Electron, C#, .NET Framework y PowerShell.
-- **Web y extensiones** · HTML, CSS, JavaScript, TypeScript, React y Bootstrap.
+- **Web y extensiones** · HTML, CSS, JavaScript, TypeScript, React, Bootstrap y Node.js.
 - **Mods y herramientas** · Lua, Steamodded, Lovely, Talisman, Python, Java, FFmpeg y Git.
 
 </details>
