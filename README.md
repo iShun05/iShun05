@@ -13,7 +13,7 @@
 <p align="center">Proyectos, agentes de IA y terminal en un mismo espacio.<br><a href="https://github.com/iShun05/Nexo/releases/latest"><strong>Descargar iNexo v0.7.21</strong></a> · <a href="https://github.com/iShun05/Nexo">Ver código</a></p>
 
 <p align="center">
-<a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con agentes locales de Ollama. · Descargar v0.23"></a>
+<a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con agentes locales de Ollama. · Descargar v0.24"></a>
 <a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-inexorelevo.svg" width="338" alt="iNexoRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
 </p>
