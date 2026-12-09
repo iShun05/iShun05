@@ -16,6 +16,7 @@
 <a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con agentes locales de Ollama. · Descargar v0.29"></a>
 <a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-inexorelevo.svg" width="338" alt="iNexoRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
+<img src="assets/perfil-inexoinstaller.svg" width="338" alt="iNexoInstaller · macOS, Linux y Windows · Instala y mantiene tus aplicaciones en cualquier sistema. · Aplicación privada">
 </p>
 
 ### Otras aplicaciones fuera del ecosistema iNexo
