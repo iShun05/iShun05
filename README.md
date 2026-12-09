@@ -17,6 +17,7 @@
 <a href="https://github.com/iShun05/iRelevo/releases/latest"><img src="assets/perfil-inexorelevo.svg" width="338" alt="iNexoRelevo · Claude Desktop en macOS · Reparte tareas entre asistentes de IA y empieza tras aprobar el plan. · Descargar v0.4.0"></a>
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
 <img src="assets/perfil-inexoinstaller.svg" width="338" alt="iNexoInstaller · macOS, Linux y Windows · Instala y mantiene tus aplicaciones en cualquier sistema. · Aplicación privada">
+<img src="assets/perfil-inexowhatsapp.svg" width="338" alt="iNexoWhatsapp · macOS y Windows · Bot privado de WhatsApp para crear stickers con audio desde vídeos. · Aplicación privada">
 </p>
 
 ### Otras aplicaciones fuera del ecosistema iNexo
@@ -24,7 +25,6 @@
 <p align="center">
 <a href="https://github.com/iShun05/iWinInstaller/releases/latest"><img src="assets/perfil-iwininstaller.svg" width="338" alt="iWinInstaller · Windows 10 y 11 · Instalación de programas, diagnóstico y mantenimiento del PC. · Descargar v5.9"></a>
 <img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
-<img src="assets/perfil-iaudiostickerbot.svg" width="338" alt="iAudioStickerBot · macOS y Windows · Bot privado de WhatsApp para crear stickers con audio desde vídeos. · Aplicación privada">
 </p>
 
 ## Extensiones
