@@ -10,7 +10,7 @@
 <a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y renderizado por GPU. · Descargar v0.30"></a>
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
 <img src="assets/perfil-inexowhatsapp.svg" width="338" alt="iNexoWhatsapp · macOS y Windows · Bot privado de WhatsApp para crear stickers con audio desde vídeos. · Aplicación privada">
-<a href="https://github.com/iShun05/iNexoScreenshot"><img src="assets/perfil-inexoscreenshot.svg" width="338" alt="iNexoScreenshot · macOS, Windows y Linux · Captura y anotación local en Rust · Ver código"></a>
+<a href="https://github.com/iShun05/iNexoTools"><img src="assets/perfil-inexotools.svg" width="338" alt="iNexoTools · macOS, Windows y Linux · Capturas, OCR, vídeo y ventana flotante en Mac · Ver código"></a>
 </p>
 
 ### Otras aplicaciones fuera del ecosistema iNexo
@@ -45,7 +45,7 @@
 <details>
 <summary>Código fuente y tecnologías</summary>
 
-[iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iNexoScreenshot](https://github.com/iShun05/iNexoScreenshot) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
+[iNexoTTY](https://github.com/iShun05/iNexoTTY) · [iNexoTools](https://github.com/iShun05/iNexoTools) · [Balatro-Modpack-ES](https://github.com/iShun05/Balatro-Modpack-ES) · [GuiaTraduccionES-Balatro](https://github.com/iShun05/GuiaTraduccionES-Balatro) · [Isaac-Modpack-ES](https://github.com/iShun05/Isaac-Modpack-ES) · [PvZ-Fusion-ES](https://github.com/iShun05/PvZ-Fusion-ES)
 
 - **Aplicaciones** · Swift, SwiftUI, Xcode, Rust, Tauri, Electron, C#, .NET Framework y PowerShell.
 - **Web y extensiones** · HTML, CSS, JavaScript, TypeScript, React, Bootstrap y Node.js.
