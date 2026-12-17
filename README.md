@@ -34,6 +34,12 @@ Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos qu
 <img src="assets/perfil-inexoplay.svg" width="338" alt="iNexoPlay · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
 </p>
 
+### Modo oscuro y lectura limpia
+
+<p align="center">
+<img src="assets/perfil-inexofocus.svg" width="338" alt="iNexoFocus · Brave y Chrome · Modo oscuro sin invertir fotos o vídeo, limpieza por sitio y ajustes de YouTube">
+</p>
+
 ## Trabajo
 
 <p align="center">
