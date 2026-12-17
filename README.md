@@ -17,7 +17,7 @@ Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos qu
 
 <p align="center">
 <img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
-<img src="assets/perfil-inexowhatsapp.svg" width="338" alt="INexoDashboard · Panel local · Estudio de stickers, herramientas y panel de Instagram · Proyecto privado">
+<img src="assets/perfil-inexowhatsapp.svg" width="338" alt="INexoDashboard · Panel local · Estudio de stickers de WhatsApp y comparación de seguidores de Instagram · Proyecto privado">
 </p>
 
 ### Otras aplicaciones
@@ -29,7 +29,6 @@ Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos qu
 ## Extensiones
 
 <p align="center">
-<img src="assets/perfil-iinstagramview.svg" width="338" alt="iNexoInstagram · Safari · Chrome / Chromium · Compara seguidores y seguidos de tu perfil. · Safari en iPhone, iPad y Mac">
 <img src="assets/perfil-imangatranslate.svg" width="338" alt="iMangaTranslate · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
 <img src="assets/perfil-iplayvideo.svg" width="338" alt="iPlayVideo · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
 </p>
