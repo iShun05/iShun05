@@ -28,10 +28,10 @@ Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos qu
 <img src="assets/perfil-inexotranslator.svg" width="338" alt="INexoTranslator · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
 </p>
 
-### Reproducción de vídeo e interfaz
+### Reproducción de vídeo
 
 <p align="center">
-<img src="assets/perfil-inexobrowser.svg" width="338" alt="INexoBrowser · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
+<img src="assets/perfil-inexoplay.svg" width="338" alt="iNexoPlay · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
 </p>
 
 ## Trabajo
