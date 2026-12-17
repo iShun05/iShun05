@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/portada-perfil.svg" width="760" alt="iShun05 · Desarrollo independiente en Valencia · Apps, extensiones, web y mods"></p>
+<p align="center"><img src="assets/portada-perfil-v2.svg" width="760" alt="iShun05 · Desarrollo independiente en Valencia · Apps, extensiones, web y mods"></p>
 
 <p align="center"><a href="#aplicaciones"><strong>Apps</strong></a> · <a href="#extensiones"><strong>Extensiones</strong></a> · <a href="#páginas-web"><strong>Web</strong></a> · <a href="#mods-y-juegos"><strong>Mods y juegos</strong></a> · <a href="https://www.instagram.com/_shun._05/">Instagram</a></p>
 
