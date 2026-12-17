@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/portada-perfil-v2.svg" width="760" alt="iShun05 · Desarrollo independiente en Valencia · Apps, extensiones, web y mods"></p>
 
-<p align="center"><a href="#aplicaciones"><strong>Apps</strong></a> · <a href="#extensiones"><strong>Extensiones</strong></a> · <a href="#páginas-web"><strong>Web</strong></a> · <a href="#mods-y-juegos"><strong>Mods y juegos</strong></a> · <a href="https://www.instagram.com/_shun._05/">Instagram</a></p>
+<p align="center"><a href="#aplicaciones"><strong>Apps</strong></a> · <a href="#extensiones"><strong>Extensiones</strong></a> · <a href="#trabajo"><strong>Trabajo</strong></a> · <a href="#páginas-web"><strong>Web</strong></a> · <a href="#mods-y-juegos"><strong>Mods y juegos</strong></a> · <a href="https://www.instagram.com/_shun._05/">Instagram</a></p>
 
 ## Aplicaciones
 
@@ -20,17 +20,24 @@ Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos qu
 <img src="assets/perfil-inexowhatsapp.svg" width="338" alt="INexoDashboard · Panel local · Estudio de stickers de WhatsApp y comparación de seguidores de Instagram · Proyecto privado">
 </p>
 
-### Otras aplicaciones
-
-<p align="center">
-<img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
-</p>
-
 ## Extensiones
 
+### Lectura
+
 <p align="center">
-<img src="assets/perfil-imangatranslate.svg" width="338" alt="iMangaTranslate · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
-<img src="assets/perfil-iplayvideo.svg" width="338" alt="iPlayVideo · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
+<img src="assets/perfil-inexotranslator.svg" width="338" alt="INexoTranslator · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
+</p>
+
+### Reproducción de vídeo e interfaz
+
+<p align="center">
+<img src="assets/perfil-inexobrowser.svg" width="338" alt="INexoBrowser · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
+</p>
+
+## Trabajo
+
+<p align="center">
+<img src="assets/perfil-inexoworking.svg" width="338" alt="iNexoWorking · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
 </p>
 
 ## Páginas web
