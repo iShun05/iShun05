@@ -4,16 +4,23 @@
 
 ## Aplicaciones
 
-### Ecosistema iNexo
+Desarrollo herramientas para lo que uso a diario: terminal, capturas y flujos que prefiero ejecutar en local.
+
+### Destacados · Código público
 
 <p align="center">
-<a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y renderizado por GPU. · Descargar v0.30"></a>
-<img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
-<img src="assets/perfil-inexowhatsapp.svg" width="338" alt="iNexoWhatsapp · macOS y Windows · Bot privado de WhatsApp para crear stickers con audio desde vídeos. · Aplicación privada">
-<a href="https://github.com/iShun05/iNexoTools"><img src="assets/perfil-inexotools.svg" width="338" alt="iNexoTools · macOS, Windows y Linux · Capturas, OCR, vídeo y ventana flotante en Mac · Ver código"></a>
+<a href="https://github.com/iShun05/iNexoTTY/releases/latest"><img src="assets/perfil-inexotty.svg" width="338" alt="iNexoTTY · macOS · Terminal nativa en Rust con libghostty-vt y renderizado por GPU. · Descargar última versión"></a>
+<a href="https://github.com/iShun05/iNexoTools"><img src="assets/perfil-inexotools.svg" width="338" alt="iNexoTools · Capturas, OCR y vídeo local · Utilidades de la barra de menús en macOS · Ver código"></a>
 </p>
 
-### Otras aplicaciones fuera del ecosistema iNexo
+### Ecosistema iNexo · Proyectos privados
+
+<p align="center">
+<img src="assets/perfil-inexokey.svg" width="338" alt="iNexoKey · macOS y iPhone · Contraseñas, llaves de acceso y marcadores cifrados. · Aplicación privada">
+<img src="assets/perfil-inexowhatsapp.svg" width="338" alt="INexoDashboard · Panel local · Estudio de stickers, herramientas y panel de Instagram · Proyecto privado">
+</p>
+
+### Otras aplicaciones
 
 <p align="center">
 <img src="assets/perfil-iworkinghours.svg" width="338" alt="iWorkingHours · iPhone · Registro de turnos, cuartos de hora y horas nocturnas. · Aplicación privada">
@@ -22,7 +29,7 @@
 ## Extensiones
 
 <p align="center">
-<img src="assets/perfil-iinstagramview.svg" width="338" alt="iInstagramView · Safari · Chrome / Chromium · Consulta quién te sigue y quién no te sigue de vuelta. · Safari en iPhone, iPad y Mac">
+<img src="assets/perfil-iinstagramview.svg" width="338" alt="iNexoInstagram · Safari · Chrome / Chromium · Compara seguidores y seguidos de tu perfil. · Safari en iPhone, iPad y Mac">
 <img src="assets/perfil-imangatranslate.svg" width="338" alt="iMangaTranslate · Safari · Lectura y traducción de manga con reconocimiento de Apple Vision. · Safari en iPhone, iPad y Mac">
 <img src="assets/perfil-iplayvideo.svg" width="338" alt="iPlayVideo · Safari · Chrome / Chromium · Panel flotante para controlar velocidad, volumen y saltos. · Safari en iPhone, iPad y Mac">
 </p>
@@ -35,11 +42,13 @@
 
 ## Mods y juegos
 
+Traducciones y packs de mods en español. Cada tarjeta abre la última versión publicada.
+
 <p align="center">
-<a href="https://github.com/iShun05/Balatro-Modpack-ES/releases/latest"><img src="assets/perfil-balatro.svg" width="338" alt="Balatro Modpack ES · Balatro · Pack de mods en español con instaladores y guía. · Descargar v0.5 · Windows y macOS"></a>
-<a href="https://github.com/iShun05/GuiaTraduccionES-Balatro/releases/latest"><img src="assets/perfil-guiabalatro.svg" width="338" alt="Guía y Traducción ES · Balatro · Traducciones y guía de mods para Steamodded y Lovely. · Descargar v0.6 · Windows y macOS"></a>
-<a href="https://github.com/iShun05/Isaac-Modpack-ES/releases/latest"><img src="assets/perfil-isaac.svg" width="338" alt="Isaac Modpack ES · The Binding of Isaac: Repentance+ · Pack en español con REPENTOGON. Windows 10/11 · Mac con Sikarugir. · Descargar v2.3"></a>
-<a href="https://github.com/iShun05/PvZ-Fusion-ES/releases/latest"><img src="assets/perfil-pvz.svg" width="338" alt="PvZ Fusion ES · Plants vs. Zombies Fusion · Parche de traducción al español. Windows · Mac con Sikarugir. · Descargar v0.1"></a>
+<a href="https://github.com/iShun05/Balatro-Modpack-ES/releases/latest"><img src="assets/perfil-balatro.svg" width="338" alt="Balatro Modpack ES · Balatro · Pack de mods en español con instaladores y guía. · Descargar última versión · Windows y macOS"></a>
+<a href="https://github.com/iShun05/GuiaTraduccionES-Balatro/releases/latest"><img src="assets/perfil-guiabalatro.svg" width="338" alt="Guía y Traducción ES · Balatro · Traducciones y guía de mods para Steamodded y Lovely. · Descargar última versión · Windows y macOS"></a>
+<a href="https://github.com/iShun05/Isaac-Modpack-ES/releases/latest"><img src="assets/perfil-isaac.svg" width="338" alt="Isaac Modpack ES · The Binding of Isaac: Repentance+ · Pack en español con REPENTOGON. Windows 10/11 · Mac con Sikarugir. · Descargar última versión"></a>
+<a href="https://github.com/iShun05/PvZ-Fusion-ES/releases/latest"><img src="assets/perfil-pvz.svg" width="338" alt="PvZ Fusion ES · Plants vs. Zombies Fusion · Parche de traducción al español. Windows · Mac con Sikarugir. · Descargar última versión"></a>
 </p>
 
 <details>
